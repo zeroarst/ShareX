@@ -107,7 +107,7 @@
             // ScreenRecordForm
             // 
             resources.ApplyResources(this, "$this");
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             BackColor = System.Drawing.SystemColors.Window;
             Controls.Add(pInfo);
             FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
