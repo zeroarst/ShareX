@@ -1602,7 +1602,7 @@ namespace ShareX.ScreenCaptureLib
             {
                 if (ShapeManager.IsCurrentShapeValid)
                 {
-                    rect = CaptureHelpers.ClientToScreen(ShapeManager.CurrentRectangle.Round());
+                    rect = RectangleToScreen(ShapeManager.CurrentRectangle.Round());
                 }
             }
             else if (Result == RegionResult.Fullscreen)
